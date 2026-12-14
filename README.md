@@ -14,10 +14,15 @@ No framework, build step, paid package or server-side code is required. The Goog
 
 - Sections for profile, about, skills, professional experience, projects, education and certifications, services, and contact
 - Two separate concurrent Global Wissen Consult appointments with the dates provided
-- Five expandable project outlines with spaces for business problems, methods, findings, recommendations and GitHub URLs
+- Interactive project detail dialogs, including a completed commodity-price case study with verified findings, limitations, screenshots and workbook download
+- Planned concepts for other projects, clearly distinguished from completed analyses
 - Responsive navigation and layouts for desktop, tablet and phone screens
 - Keyboard focus styles, a skip link, semantic landmarks and reduced-motion support
 - Clearly marked placeholders for unconfirmed contact, CV, education, Bizmarrow dates and project details
+
+## Featured completed project
+
+[Global Commodity Price Analysis and Dashboard](projects/global-commodity-price-dashboard/README.md) includes the case study, workbook and analysis screenshots. Findings are documented with the WTI data-quality anomaly and limits of comparing mixed currencies and units.
 
 ## Folder structure
 
@@ -27,11 +32,16 @@ Data-Analytics-Portfolio/
 ├── styles.css
 ├── script.js
 ├── README.md
-└── assets/
-    └── README.md
+├── assets/
+│   └── README.md
+└── projects/
+    └── global-commodity-price-dashboard/
+        ├── README.md
+        ├── Global_Commodity_Price_Dashboard.xlsx
+        └── screenshots/
 ```
 
-Place an approved profile photo, CV PDF, project screenshots and any other local media in `assets/`. Use descriptive file names. Before making the site public, replace the CV link and the email, LinkedIn and GitHub placeholders with confirmed details.
+Place an approved profile photo, CV PDF and other local media in `assets/`. Use descriptive file names. Replace the CV link and contact placeholders only after you have confirmed the details you want to publish.
 
 ## Preview locally
 
@@ -51,26 +61,19 @@ Then visit [http://localhost:8000](http://localhost:8000). Stop the server with 
 - Change colors, spacing, typography and responsive breakpoints in `styles.css`.
 - Change menu and scroll behavior in `script.js`.
 - Save your edits, then refresh the browser to see them.
-- To add a project, copy one complete `<article class="project-card reveal">...</article>` inside the project grid in `index.html`. Update the title, summary, tool label and each field inside its `<details>` element. Replace the repository placeholder with the real GitHub URL only after it exists.
+- To add a project, copy one complete `<article class="project-card reveal">...</article>` inside the project grid in `index.html`, then add matching content to `detailContent` in `script.js`. Add screenshot files to the project folder and use verified relative paths. Keep planned work clearly labelled until the analysis is complete.
 - To add a profile photo, place the image in `assets/` and replace the `.profile-placeholder` element in `index.html` with an `<img>` element and descriptive alt text. Add the CV PDF to `assets/` and change the Download CV button to point to it.
 
 ## Publish with GitHub Pages
 
-These steps publish the site publicly. The project has a local Git repository; no GitHub repository or public site has been created yet.
+This portfolio is connected to the public `NeneTechie/data-analytics-portfolio` repository and GitHub Pages. Commit and push changes to `main` to update the repository and the published site. The commodity-price case study and workbook are in `projects/global-commodity-price-dashboard/`.
 
-1. Create a GitHub account if you do not already have one, then create a new repository. A clear name such as `nene-okogo-portfolio` works well. Choose **Public** if you want to use the free GitHub Pages option.
-2. In the new repository, choose **Add file → Upload files** and upload `index.html`, `styles.css`, `script.js`, `README.md`, and the `assets` folder (including the files you intend to publish).
-3. Select **Commit changes** to save the files to the repository.
-4. Open the repository’s **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and the `/(root)` folder, then save.
-5. GitHub will show the Pages address on the Settings → Pages screen after deployment finishes. Open it to check the live site.
-6. When you update the site, upload or edit the changed files and commit them. GitHub Pages republishes the changes from the selected branch.
-
-Review every placeholder and any personal information carefully before making the repository public. A public repository and GitHub Pages site can be viewed by anyone.
+Review placeholders and personal information before adding more public material. The repository and its GitHub Pages site are visible to anyone.
 
 ## Before sharing
 
 - Add a professional photo and approved CV, if desired.
-- Add verified project data, screenshots, findings and recommendations; the current previews are illustrative only.
+- Add verified findings and repository links as planned projects are completed. Other project previews remain illustrative until their analyses are ready.
 - Add the confirmed email, LinkedIn, GitHub and phone/contact details you choose to share.
 - Confirm Bizmarrow Technologies employment dates and responsibilities, education, and any certificate dates or links.
 - Check the site on a phone and desktop after personalizing it.

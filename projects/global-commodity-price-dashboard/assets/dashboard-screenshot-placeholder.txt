@@ -1,0 +1,6 @@
+Dashboard screenshot goes here.
+
+After capturing the Dash_Board worksheet in Excel, save the image in this folder as:
+commodity-dashboard.png
+
+Then update README.md and CASE_STUDY.md if you want to embed the screenshot.

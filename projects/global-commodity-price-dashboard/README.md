@@ -4,6 +4,10 @@
 
 This descriptive analysis explores **110,515 daily price observations** for 28 commodities across six categories, from **1 January 2010 through 30 April 2026**. The project combines the supplied Excel workbook, its PivotTables and interactive dashboard, independent data checks, and four supporting analysis charts. It does not forecast prices or establish why prices changed.
 
+![Global Commodity Price Dashboard in Microsoft Excel](screenshots/global-commodity-price-dashboard.png)
+
+*Excel dashboard overview showing the workbook's KPI cards, charts, currency and category slicers, and date timeline.*
+
 See the [portfolio case study](CASE_STUDY.md) for the business questions, method, findings and recommendations, and the [data dictionary](DATA_DICTIONARY.md) for source fields and measurement units.
 
 ## Business question
@@ -78,7 +82,7 @@ The following four existing PNGs are supporting analysis charts, not captures of
 
 ![WTI floor-value anomaly compared with Brent crude](screenshots/wti_vs_brent_data_quality.png)
 
-The actual Excel `Dash_Board` screenshot is **still pending**. The existing `assets/dashboard-screenshot-placeholder.txt` marks this status; it is not a substitute image.
+The actual Excel `Dash_Board` screenshot is displayed above; the four images here remain supporting analysis charts.
 
 ## Limitations and interpretation notes
 
@@ -105,4 +109,4 @@ The actual Excel `Dash_Board` screenshot is **still pending**. The existing `ass
 - `CASE_STUDY.md` — business questions, method, findings, recommendations and limitations.
 - `DATA_DICTIONARY.md` — source fields, units and interpretation guidance.
 - `screenshots/` — four supporting analysis chart exports.
-- `assets/dashboard-screenshot-placeholder.txt` — note that the actual dashboard screenshot is pending.
+- `assets/dashboard-screenshot-placeholder.txt` — original placeholder note retained after adding the dashboard screenshot above.

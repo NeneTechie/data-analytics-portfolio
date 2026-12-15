@@ -70,9 +70,21 @@ Checks covered missing values, exact duplicates, duplicate date-and-commodity pa
 4. **Treat 2026 as year-to-date.** The source ends on 30 April 2026. Compare it with January–April periods in prior years rather than with complete calendar years.
 5. **Describe category counts as record coverage only.** The 29,750 soft-commodity records and 11,544 battery-metal records measure dataset record volume, not global market share or economic importance.
 
-## Supporting charts and dashboard screenshot
+## Excel Dashboard Visualisations
 
-The following four existing PNGs are supporting analysis charts, not captures of the Excel dashboard. They are retained in `screenshots/` and referenced relative to this README.
+The four images below are direct Excel-native exports of the chart objects on the `Dash_Board` worksheet. The full dashboard screenshot is shown below the project introduction above.
+
+![Excel Doughnut chart: Category by Commodity](screenshots/excel-dashboard-charts/category-by-commodity-doughnut.png)
+
+![Excel bar chart: Average Price by Commodity](screenshots/excel-dashboard-charts/average-price-by-commodity-bar.png)
+
+![Excel 3-D column chart: Monthly Price Analysis](screenshots/excel-dashboard-charts/monthly-price-analysis-3d-column.png)
+
+![Excel line chart: Historical Price Trend by Year](screenshots/excel-dashboard-charts/historical-price-trend-by-year-line.png)
+
+## Python-Generated Supporting Analysis
+
+These four existing charts were generated with Python to provide supporting analyses. They are separate from the Excel dashboard chart exports above.
 
 ![Monthly average prices for gold, copper, lithium carbonate and Brent crude, shown on separate scales](screenshots/headline_price_history.png)
 
@@ -81,8 +93,6 @@ The following four existing PNGs are supporting analysis charts, not captures of
 ![Annualised volatility of daily price changes by commodity](screenshots/volatility_by_commodity.png)
 
 ![WTI floor-value anomaly compared with Brent crude](screenshots/wti_vs_brent_data_quality.png)
-
-The actual Excel `Dash_Board` screenshot is displayed above; the four images here remain supporting analysis charts.
 
 ## Limitations and interpretation notes
 
@@ -108,5 +118,7 @@ The actual Excel `Dash_Board` screenshot is displayed above; the four images her
 - `Global_Commodity_Price_Dashboard.xlsx` — supplied workbook, preserved without changes.
 - `CASE_STUDY.md` — business questions, method, findings, recommendations and limitations.
 - `DATA_DICTIONARY.md` — source fields, units and interpretation guidance.
-- `screenshots/` — four supporting analysis chart exports.
+- `screenshots/global-commodity-price-dashboard.png` — full Excel dashboard screenshot.
+- `screenshots/excel-dashboard-charts/` — four Excel-native dashboard chart exports.
+- `screenshots/` — four Python-generated supporting analysis charts.
 - `assets/dashboard-screenshot-placeholder.txt` — original placeholder note retained after adding the dashboard screenshot above.

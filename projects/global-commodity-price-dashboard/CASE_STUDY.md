@@ -2,7 +2,7 @@
 
 ## Project summary
 
-This project explores daily prices for 28 commodities across six categories from **1 January 2010 through 30 April 2026**. It uses the supplied Excel workbook for its source data, Data Model, PivotTables, PivotCharts and interactive dashboard, alongside Python-supported validation and four supporting analysis charts.
+This project explores daily prices for 28 commodities across six categories from **1 January 2010 through 30 April 2026**. Microsoft Excel was used for the source data, Data Model, PivotTables, PivotCharts and interactive dashboard. Python supported validation and four separate analytical visualisations.
 
 **Role:** Data Analyst / Project author
 
@@ -46,7 +46,33 @@ The slicers and timeline filter the dashboard view in desktop Excel. Several das
 
 Python with pandas and NumPy supported structural checks and independent summary calculations. Checks covered missing values, exact duplicates, duplicate date-and-commodity pairs, consistency between `date` and its `year` and `month` fields, and consistency of each commodity's assigned unit, currency and category. These checks found no issues. Per-commodity averages, maximums and minimums were recalculated and reconciled against all 28 cached workbook PivotTable results.
 
-Matplotlib was used to export four supporting analysis charts in `screenshots/`. They are separate analysis visuals, not replacements for screenshots of the actual Excel dashboard. The actual dashboard screenshot remains pending and is marked by `assets/dashboard-screenshot-placeholder.txt`.
+Matplotlib was used for four Python-generated supporting analysis charts. The full Excel dashboard screenshot is available at `screenshots/global-commodity-price-dashboard.png`; the original placeholder text file is retained. The Excel dashboard itself is interactive in desktop Excel, while the exported PNGs are static views.
+
+## Excel Dashboard Visualisations
+
+Excel was used to build the interactive dashboard. The full dashboard screenshot below preserves its overall layout; the four individual chart images are direct Excel-native exports from the `Dash_Board` worksheet.
+
+![Full Excel dashboard screenshot](screenshots/global-commodity-price-dashboard.png)
+
+![Excel Doughnut chart: Category by Commodity](screenshots/excel-dashboard-charts/category-by-commodity-doughnut.png)
+
+![Excel bar chart: Average Price by Commodity](screenshots/excel-dashboard-charts/average-price-by-commodity-bar.png)
+
+![Excel 3-D column chart: Monthly Price Analysis](screenshots/excel-dashboard-charts/monthly-price-analysis-3d-column.png)
+
+![Excel line chart: Historical Price Trend by Year](screenshots/excel-dashboard-charts/historical-price-trend-by-year-line.png)
+
+## Python-Generated Supporting Analysis
+
+Python was used for data checks and summary calculations; Matplotlib was used to produce these four separate analytical visualisations. They supplement the Excel dashboard and are not exports of its chart objects.
+
+![Monthly average prices for gold, copper, lithium carbonate and Brent crude, shown on separate scales](screenshots/headline_price_history.png)
+
+![Change in annual average price from each commodity's first full year to 2025](screenshots/price_change_first_year_to_2025.png)
+
+![Annualised volatility of daily price changes by commodity](screenshots/volatility_by_commodity.png)
+
+![WTI floor-value anomaly compared with Brent crude](screenshots/wti_vs_brent_data_quality.png)
 
 ## Findings
 
@@ -98,7 +124,9 @@ Matplotlib was used to export four supporting analysis charts in `screenshots/`.
 - Original Excel workbook with its source data, Data Model, PivotTables, PivotCharts, slicers, timeline and dashboard.
 - [README](README.md) with project overview, findings, workbook notes and recommendations.
 - [Data dictionary](DATA_DICTIONARY.md) with source field and unit definitions.
-- Four existing supporting analysis charts in `screenshots/`.
-- `assets/dashboard-screenshot-placeholder.txt`, marking that an actual Excel dashboard screenshot is still pending.
+- Full Excel dashboard screenshot: `screenshots/global-commodity-price-dashboard.png`.
+- Four Excel-native dashboard chart exports in `screenshots/excel-dashboard-charts/`.
+- Four Python-generated supporting analysis charts in `screenshots/`.
+- `assets/dashboard-screenshot-placeholder.txt`, retained as the original placeholder note after the dashboard screenshot was added.
 
 The portfolio website links to the project's GitHub folder. No employment, business-impact or causal claim is made from this descriptive workbook analysis.

@@ -134,91 +134,79 @@ const detailContent = {
       }
     ]
   },
+  "project-streamline": {
+    kicker: "COMPLETED PROJECT · EXCEL DASHBOARD",
+    title: "Streamline Logistics Solutions",
+    intro: "An interactive Excel dashboard exploring 1,500 delivery orders across 19 fields, with analysis of fulfilment, delays, drivers, routes, vehicles, allocation rules and customer feedback.",
+    status: "Completed Excel dashboard project. Findings are descriptive patterns in the supplied dataset and do not establish the causes of delivery delays.",
+    projectSections: [
+      { title: "Project Overview", paragraphs: ["Business problem: provide logistics stakeholders with a consolidated view of delivery operations and identify areas that may warrant further investigation.", "Dataset: 1,500 delivery orders and 19 fields, including timestamps, delivery locations, order status, driver IDs, vehicle types, delay minutes, routes, delivery zones and customer feedback.", "Tools: Microsoft Excel, formulas, PivotTables, PivotCharts, slicers and timeline."] },
+      { title: "Dashboard and Analysis", paragraphs: ["The dashboard explores order status, average delivery delay by driver, route and city, vehicle performance, allocation rules, delivery delays by hour and customer feedback. Filters include order month, order day, order status and delivery zone."], overview: { src: "https://github.com/user-attachments/assets/df1973e2-af14-4e38-9b95-01ed1d1aa0dc", alt: "Original Streamline Logistics Excel dashboard screenshot", caption: "Original dashboard screenshot from the project repository." }, visuals: { label: "View supporting analysis screenshots", images: [
+        {src:"https://github.com/user-attachments/assets/aef453e5-bc74-4bf0-9946-87737629b884",alt:"Average delivery delay by driver",caption:"Average delivery delay by driver."},
+        {src:"https://github.com/user-attachments/assets/55326a95-31e9-45e4-9835-11bb4fa9ba55",alt:"Route and vehicle performance analysis",caption:"Route and vehicle performance analysis."},
+        {src:"https://github.com/user-attachments/assets/3a6b602a-7dcd-471e-a95e-3140f28e117b",alt:"Allocation rule analysis",caption:"Allocation rule analysis."},
+        {src:"https://github.com/user-attachments/assets/c9322425-4588-4697-a00e-77d584502394",alt:"Average delivery delay by city",caption:"Average delivery delay by city."},
+        {src:"https://github.com/user-attachments/assets/86ef5fcd-e57a-4dab-a6dd-371247be046d",alt:"Delivery delay by hour",caption:"Delivery delay by hour."},
+        {src:"https://github.com/user-attachments/assets/2695cbac-77a4-40c4-b115-17b117c36fcf",alt:"Customer feedback distribution",caption:"Customer feedback distribution."}
+      ] } },
+      { title: "Selected Findings", bullets: ["In-progress orders slightly outnumber completed orders in the analysed view.", "Driver D86 recorded the highest average delay among the drivers analysed.", "Route 5 had the lowest average delay and Route 3 the highest.", "Van A recorded the strongest delivery performance among the vehicle types compared.", "Standard Allocation Rules had a lower average delay than Expedited Rules in this dataset.", "Delivery delays peaked at approximately 1:00 PM; City E recorded the highest average delay.", "Negative customer feedback slightly exceeded positive feedback."] },
+      { title: "Interpretation and Limitations", paragraphs: ["These are descriptive findings from the project analysis and should be interpreted in the context of selected dashboard filters. They do not establish why delays occurred or prove that a particular driver, route, vehicle or allocation rule caused an outcome. Operational recommendations should be tested with additional context." ] },
+      { title: "Project Resources", paragraphs: ["Review the full methodology, findings, limitations and original deliverables in the GitHub repository."], links: [
+        {href:"https://github.com/NeneTechie/Streamline_Logistics-Solutions",text:"Open GitHub project and README"},
+        {href:"https://github.com/user-attachments/files/30721894/Delivery.data.xlsx",text:"Download delivery dataset"},
+        {href:"https://github.com/user-attachments/files/30722037/Excel_Project_on_Streamline_Logistics_Solutions_Dashboard.pdf",text:"Open project presentation (PDF)"}
+      ] }
+    ]
+  },
+  "project-hospital": {
+    kicker: "COMPLETED PROJECT · POWER BI",
+    title: "Hospital Patient Visit & Outcome Analysis",
+    intro: "A Power BI project exploring 250 hospital visit records across four hospitals and six departments, covering patient demographics, visit patterns, treatment duration and recorded outcomes.",
+    status: "The dataset is illustrative and has not been independently verified as real hospital data. It must not be treated as clinical evidence or a measure of actual hospital performance.",
+    projectSections: [
+      {title:"Project Overview",paragraphs:["Business question: how can structured visit records be explored to describe service activity, patient demographics and recorded outcomes?", "Dataset: 250 records dated 1 January to 27 June 2024, covering four hospital labels and six departments. Fields include visit date, hospital, department, gender, age, diagnosis, treatment type, treatment duration and outcome.", "Tools: Power BI Desktop, Power Query, DAX and CSV."]},
+      {title:"Verified Dataset Findings",bullets:["Weekday visits: 189 (75.6%); Tuesday had the highest count with 47 visits.","Female visits: 129 (51.6%); male visits: 121 (48.4%).","Average recorded treatment duration: 10.15 days.","Recorded outcomes: recovered 153 (61.2%), under treatment 61 (24.4%), referred 19 (7.6%) and deceased 17 (6.8%)."]},
+      {title:"Interpretation and Limitations",paragraphs:["These figures describe only the 250 records in the repository. They do not establish quality of care, patient risk or clinical effectiveness. The dataset has no admission-method or time-of-day fields, so this project makes no claims about emergency admission proportions or hourly peaks. Confirm the Power BI measures against the CSV before relying on report totals."]},
+      {title:"Project Resources",paragraphs:["The repository includes the editable Power BI report, source CSV, presentation and supporting project document."],links:[
+        {href:"https://github.com/NeneTechie/Hospital-Patient-Analysis",text:"Open GitHub project and README"},
+        {href:"https://github.com/NeneTechie/Hospital-Patient-Analysis/blob/main/Hospital%20Patient%20Analysis.pbix",text:"Open or download Power BI report"},
+        {href:"https://github.com/NeneTechie/Hospital-Patient-Analysis/blob/main/PowerBI_Healthcare_Visits.csv",text:"View source dataset"},
+        {href:"https://github.com/NeneTechie/Hospital-Patient-Analysis/blob/main/Hospital%20Patient%20Visit%20%26%20Outcome%20Analysis.pptx",text:"Open project presentation"}
+      ]}
+    ]
+  },
+  "project-transport": {
+    kicker: "COMPLETED PROJECT · SQL AND POWER BI",
+    title: "Intercity Bus Transportation Schedule Analysis",
+    intro: "An exploratory SQL and Power BI project using 200 intercity trip records to examine operator activity, route frequency, bus-stop patterns and origin–destination pairs.",
+    status: "The dataset is a sample schedule, not a complete transport network. Trip counts do not measure passenger demand, service quality, punctuality or profitability.",
+    projectSections: [
+      {title:"Project Overview",paragraphs:["Business problem: understand how recorded trips are distributed across operators, routes, stops and dates.", "Dataset: 200 trip records from 1 June to 1 July 2024, with four operators, four route labels and six bus-stop or terminal labels.", "Tools: MySQL for querying and Power BI for dashboard development."]},
+      {title:"Findings from the Dataset",bullets:["CityRide and QuickMove recorded 54 trips each; GreenLine recorded 47 and MetroTrans 45.","Route D had the highest frequency with 57 trips, followed by Route B (50), Route C (48) and Route A (45).","Port Harcourt to Kano was the most frequent origin–destination pair, appearing 16 times.","The dataset includes six bus-stop or terminal labels."]},
+      {title:"Dashboard Preview",paragraphs:["The repository contains the original Power BI screenshot and editable PBIX report."],overview:{src:"https://raw.githubusercontent.com/NeneTechie/Transportation-Schedule/main/Power%20Bi%20Picture%20%20and%20File/Power%20BI.png",alt:"Original transportation schedule Power BI dashboard screenshot",caption:"Original Power BI dashboard screenshot from the repository."}},
+      {title:"Limitations",paragraphs:["The data does not include passenger counts, fares, vehicle capacity, delays or verified journey durations. Departure and arrival fields contain clock times without a separate arrival date, so overnight journey duration and punctuality cannot be established reliably."]},
+      {title:"Project Resources",links:[
+        {href:"https://github.com/NeneTechie/Transportation-Schedule",text:"Open GitHub project and README"},
+        {href:"https://github.com/NeneTechie/Transportation-Schedule/blob/main/SQL%20Queries/Project.sql",text:"Review SQL queries"},
+        {href:"https://github.com/NeneTechie/Transportation-Schedule/blob/main/Power%20Bi%20Picture%20%20and%20File/Transportation_sch.%20Power%20BI.pbix",text:"Open or download Power BI report"},
+        {href:"https://github.com/NeneTechie/Transportation-Schedule/blob/main/transportation_schedule.csv",text:"View source dataset"}
+      ]}
+    ]
+  },
   "project-sales": {
-    kicker: "PROJECT DETAIL · PLANNED",
-    title: "Sales Performance Analysis",
-    intro: "A planned sales analysis and reporting project using Excel and Power BI.",
-    status: "Planned project. No analysis results or completed outcomes are available yet.",
-    fields: [
-      { label: "Business problem", value: "Pending — confirm the business question and project scope." },
-      { label: "Dataset", value: "Pending — dataset source and coverage have not been confirmed." },
-      { label: "Tools and technologies", value: "Microsoft Excel and Power BI (tools listed for this project)." },
-      { label: "Methodology", value: "Pending — document the data preparation, analysis and reporting steps after they are completed." },
-      { label: "Key findings", value: "Pending — add findings only after completing the analysis." },
-      { label: "Recommendations", value: "Pending — add recommendations supported by verified findings." },
-      { label: "GitHub project link", value: "Pending — a project repository URL has not been added.", wide: true }
-    ]
-  },
-  "project-dashboard": {
-    kicker: "PROJECT DETAIL · PLANNED",
-    title: "Business Performance Dashboard",
-    intro: "A planned Power BI dashboard concept for exploring business performance indicators.",
-    status: "Planned project. No dashboard results or completed outcomes are available yet.",
-    fields: [
-      { label: "Business problem", value: "Pending — confirm the business context and performance questions." },
-      { label: "Dataset", value: "Pending — dataset source and coverage have not been confirmed." },
-      { label: "Tools and technologies", value: "Power BI (tool listed for this project)." },
-      { label: "Methodology", value: "Pending — document metric selection, data preparation and dashboard design after development." },
-      { label: "Key findings", value: "Pending — add findings only after completing and validating the dashboard." },
-      { label: "Recommendations", value: "Pending — add recommendations supported by verified findings." },
-      { label: "GitHub project link", value: "Pending — a project repository URL has not been added.", wide: true }
-    ]
-  },
-  "project-customer": {
-    kicker: "PROJECT DETAIL · PLANNED",
-    title: "Customer Behaviour Analysis",
-    intro: "A planned SQL project to explore customer behaviour in a dataset selected for the analysis.",
-    status: "Planned project. No analysis results or completed outcomes are available yet.",
-    fields: [
-      { label: "Business problem", value: "Pending — define the use case after confirming the dataset and analysis scope." },
-      { label: "Dataset", value: "Pending — dataset source and coverage have not been confirmed." },
-      { label: "Tools and technologies", value: "SQL (tool listed for this project)." },
-      { label: "Methodology", value: "Pending — document the queries and analysis steps after they are completed." },
-      { label: "Key findings", value: "Pending — add findings only after completing the analysis." },
-      { label: "Recommendations", value: "Pending — add recommendations supported by verified findings." },
-      { label: "GitHub project link", value: "Pending — a project repository URL has not been added.", wide: true }
-    ]
-  },
-  "project-eda": {
-    kicker: "PROJECT DETAIL · PLANNED",
-    title: "Exploratory Data Analysis",
-    intro: "A planned Python-based exploration of a dataset selected for the project.",
-    status: "Planned project. No analysis results or completed outcomes are available yet.",
-    fields: [
-      { label: "Business problem", value: "Pending — confirm the dataset and the questions to explore." },
-      { label: "Dataset", value: "Pending — dataset source and coverage have not been confirmed." },
-      { label: "Tools and technologies", value: "Python (tool listed for this project)." },
-      { label: "Methodology", value: "Pending — document data checks, exploration and analysis steps after completion." },
-      { label: "Key findings", value: "Pending — add findings only after completing the analysis." },
-      { label: "Recommendations", value: "Pending — add recommendations supported by verified findings." },
-      { label: "GitHub project link", value: "Pending — a project repository URL has not been added.", wide: true }
-    ]
-  },
-  "credential-google": {
-    kicker: "CREDENTIAL DETAIL",
-    title: "Google Data Analytics Professional Certificate",
-    intro: "This certificate is listed in the portfolio with Coursera as the learning platform.",
-    status: "No certificate preview or verification link has been added yet.",
-    fields: [
-      { label: "Issuing organisation", value: "Google." },
-      { label: "Learning platform", value: "Coursera (as listed in the portfolio)." },
-      { label: "Description", value: "Credential name provided. Add the official certificate description when confirmed." },
-      { label: "Skills covered", value: "Pending — confirm from the certificate record before listing specific skills." },
-      { label: "Certificate preview or download", value: "Pending — add the genuine certificate file to the assets folder if you want to display it." },
-      { label: "Verification link", value: "Pending — add the official credential URL when available.", wide: true }
-    ]
-  },
-  "credential-mda": {
-    kicker: "CREDENTIAL DETAIL",
-    title: "Master Data Analyst (MDA) Certificate",
-    intro: "This certificate is listed in the portfolio as awarded by 10Alytics.",
-    status: "No certificate preview or verification link has been added yet.",
-    fields: [
-      { label: "Issuing organisation", value: "10Alytics." },
-      { label: "Description", value: "Credential name provided. Add the official certificate description when confirmed." },
-      { label: "Skills covered", value: "Pending — confirm from the certificate record before listing specific skills." },
-      { label: "Certificate preview or download", value: "Pending — add the genuine certificate file to the assets folder if you want to display it." },
-      { label: "Verification link", value: "Pending — add the official credential URL when available.", wide: true }
+    kicker: "COMPLETED CLASS PROJECT · EXCEL AND POWERPOINT",
+    title: "Sales Analysis Dashboard",
+    intro: "A compact sales analysis project supported by an Excel dataset and a PowerPoint presentation containing the dashboard visual.",
+    status: "The dashboard is embedded in the PowerPoint presentation; the Excel workbook contains the source data, not an interactive dashboard. The dashboard image has not yet been extracted into the portfolio website.",
+    projectSections: [
+      {title:"Project Overview",paragraphs:["Dataset: 30 sales records dated 2 January to 9 February 2026. The supplied workbook contains the Sales Data worksheet and an Excel table.", "Tools and deliverables: Microsoft Excel dataset and a macro-enabled PowerPoint presentation. The dashboard visual is a static presentation image, not an interactive Excel dashboard."]},
+      {title:"Preliminary Dataset Summary",bullets:["Total recorded sales value: 12,720 (the dataset does not specify a currency).","Average order value: 424 across 30 records.","Largest recorded order: 1,500.","January accounts for 9,030 across 21 records; February accounts for 3,690 across nine records through 9 February.","Laptops contribute 4,500 in sales value; Mouse records the highest quantity at 26 units, with sales value of 520.","North records 4,320 in sales value, 50 more than East."]},
+      {title:"Interpretation and Limitations",paragraphs:["These are preliminary calculations from the supplied 30-row dataset. February covers only the first nine days of the month. The source does not specify a currency. Salesperson comparisons are limited because the records do not provide enough independent context to separate representative performance from region or other factors. The PowerPoint dashboard image should be treated as a presentation visual, not proof of an interactive Excel dashboard."]},
+      {title:"Project Resources",links:[
+        {href:"https://github.com/NeneTechie/Sales-Analysis-DashBoard",text:"Open GitHub project and README"},
+        {href:"https://github.com/NeneTechie/Sales-Analysis-DashBoard/blob/main/Excel_Sales_Dataset.xlsx",text:"Download Excel sales dataset"},
+        {href:"https://github.com/NeneTechie/Sales-Analysis-DashBoard/blob/main/DEP%20202%20DATA%20ANALYSIS.pptm",text:"Open PowerPoint presentation"}
+      ]}
     ]
   }
 };

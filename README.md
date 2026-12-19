@@ -14,15 +14,23 @@ No framework, build step, paid package or server-side code is required. The Goog
 
 - Sections for profile, about, skills, professional experience, projects, education and certifications, services, and contact
 - Two separate concurrent Global Wissen Consult appointments with the dates provided
-- Interactive project detail dialogs, including a completed commodity-price case study with verified findings, limitations, screenshots and workbook download
-- Planned concepts for other projects, clearly distinguished from completed analyses
+- Five featured project detail dialogs covering commodity prices, logistics, healthcare visits, intercity transportation and sales analysis
+- Project-specific findings, screenshots where available, resource links and transparent data limitations
 - Responsive navigation and layouts for desktop, tablet and phone screens
 - Keyboard focus styles, a skip link, semantic landmarks and reduced-motion support
 - Clearly marked placeholders for unconfirmed contact, CV, education, Bizmarrow dates and project details
 
-## Featured completed project
+## Featured projects
 
-[Global Commodity Price Analysis and Dashboard](projects/global-commodity-price-dashboard/README.md) includes the case study, workbook and analysis screenshots. Findings are documented with the WTI data-quality anomaly and limits of comparing mixed currencies and units.
+The portfolio currently presents five selected projects:
+
+1. [Global Commodity Price Analysis and Dashboard](projects/global-commodity-price-dashboard/README.md) — Excel and Python analysis, workbook, screenshots and documented data-quality checks.
+2. [Streamline Logistics Solutions](https://github.com/NeneTechie/Streamline_Logistics-Solutions) — Excel logistics dashboard using 1,500 delivery orders.
+3. [Hospital Patient Visit & Outcome Analysis](https://github.com/NeneTechie/Hospital-Patient-Analysis) — Power BI report and illustrative healthcare visit dataset.
+4. [Intercity Bus Transportation Schedule Analysis](https://github.com/NeneTechie/Transportation-Schedule) — SQL queries, Power BI report and 200 schedule records.
+5. [Sales Analysis Dashboard](https://github.com/NeneTechie/Sales-Analysis-DashBoard) — Excel dataset and supporting PowerPoint dashboard presentation.
+
+The four projects hosted in separate repositories are linked directly from their project details. The Sales dashboard is a static visual in the PowerPoint presentation; it is not an interactive Excel dashboard. Healthcare data is illustrative, and the portfolio labels this limitation clearly.
 
 ## Folder structure
 
